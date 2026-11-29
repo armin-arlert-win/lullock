@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullock — a bedtime puzzle</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<canvas id="game" aria-label="Lullock: drag the night wheel to settle the six stars, then breathe"></canvas>
+<div id="hud" aria-live="polite"></div>
+<div id="panel">
+  <h1>Lullock</h1>
+  <p id="panel-text">A slow puzzle for winding down.<br>
+  Turn the night wheel — drag it, or use the ← → keys —<br>
+  and settle all six stars into their places.<br>
+  No score. No timer. Nothing to lose.</p>
+  <button id="begin" type="button">Begin</button>
+</div>
+<button id="again" type="button" hidden>Begin again</button>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
